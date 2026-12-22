@@ -185,7 +185,7 @@ class ExampleConsole
   end
 end
 
-app = AuthlyX.new("test_09f6d82a741beb5078fbb11b49c178b3e03ec556a5d130fc", "1.0.0")
+app = AuthlyX.new("", "1.0.0")
 begin
   ExampleConsole.new(app).run
 ensure
